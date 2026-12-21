@@ -1,0 +1,36 @@
+{
+  "snapshot": "2026-12-21",
+  "records": 1105,
+  "parts": 6,
+  "source": "Catalogo LIVE, snapshot nativo del 21 dicembre 2026",
+  "columns": [
+    "id",
+    "evento",
+    "flag_2026",
+    "flag_2027",
+    "data_2026",
+    "data_2027",
+    "citta",
+    "regione",
+    "ambito",
+    "priorita",
+    "volontari",
+    "categoria_volontari",
+    "stato_volontari_qa",
+    "fonte_evento",
+    "fonte_volontari",
+    "organizzatore",
+    "mese_2026",
+    "mese_2027"
+  ],
+  "excluded": [
+    "note interne",
+    "registro QA integrale",
+    "sede/indirizzo dettagliato",
+    "tag originali",
+    "backup integrali"
+  ],
+  "url_fields_withheld": 2,
+  "fields_masked": 48,
+  "warning": "Dati di catalogo non equivalenti a conferme documentali. I link possono essere incompleti se parametri rimossi."
+}

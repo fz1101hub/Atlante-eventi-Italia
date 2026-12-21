@@ -1,0 +1,11 @@
+# Do not commit credentials or private backups
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.xlsx
+*.zip
+private/
+node_modules/
+.vercel/
