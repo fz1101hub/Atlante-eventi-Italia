@@ -6,13 +6,14 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 - Controlli automatici su tutti i 1.105 record. Il sito pubblico coincide con lo snapshot (ID, nome, data, città).
 - Aperte le fonti indicate per tutti i 410 record futuri o senza giorni precisi. Esito riga per riga in `verifiche.csv`.
 - "DATA PRESENTE" significa che uno script ha trovato la data del catalogo sulla pagina fonte. **Non** è una rilettura umana di sede, programma o stato dell'evento.
-- "CONFERMATO" significa che la pagina ufficiale è stata letta per quel record.
+- "CONFERMATO" significa che la pagina è stata letta per quel record. "Testo della pagina letto" riguarda la data e il testo che la circonda, non il programma.
 - I 695 eventi conclusi non sono stati riverificati. L'assenza di una call volontari non prova che non esista.
 
 ## Esito dei 410 record
 | Esito | Record |
 |---|---|
-| Data presente sulla pagina fonte (automatico) | 291 |
+| Data presente sulla pagina fonte (automatico) | 146 |
+| Confermato, testo della pagina letto | 145 |
 | Confermato sulla pagina ufficiale | 51 |
 | Data cambiata | 9 |
 | Non più in calendario | 4 |
@@ -41,18 +42,29 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 - Learning More Festival 26–28/02: il sito mostra solo il 2026 e nessuna fonte riporta il 2027.
 - Fibre Horizons 17–18/03: la homepage annuncia "new dates and location", una sottopagina conferma ancora le date.
 - Start Cup Lombardia, Piemonte Valle d'Aosta e Palermo 2026: periodo trascorso, finale da registrare.
+- AI Heroes 12/11 (RIC-ATL-20261031-003): data confermata, ma il sito indica città e sede da definire; il catalogo dice Bologna.
+- Advanced Design Conference, Como 18–19/07: date confermate, ma nel programma i giorni della settimana non corrispondono al 2027.
 - EBAday compare due volte (77 e RIC-20261018-014), già annotato nel LIVE.
 
 La prima versione di questo riesame, basata sulla sola ricerca, segnalava ItaliaSec (381) a Roma. **Era sbagliato:** il sito indica Milano, 13–14/04, come il catalogo.
 
 ## Nuovi eventi proposti
-`nuovi-eventi-proposti.csv` contiene 147 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
-- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026. Terza ricerca, sul volontariato: 13.
-- 137 hanno la data su una fonte dell'organizzatore o una scheda TED; 10 su stampa, aggregatori o fonti miste, indicati nel file.
+`nuovi-eventi-proposti.csv` contiene 240 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
+- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026. Terza ricerca, sul volontariato: 13. Quarta ricerca: 93 (ID 148–240).
+- Dei primi 147, 137 hanno la data su una fonte dell'organizzatore o una scheda TED; 10 su stampa, aggregatori o fonti miste. Dei 93 della quarta ricerca, 85 hanno una fonte dell'organizzatore e 8 una fonte secondaria. Il tipo è indicato nel file.
 - Sei hanno solo il mese: cinque conferenze GrUSP e Rome AI Festival.
 - La seconda ricerca ha coperto il calendario AEFI 2027, le pagine dei 636 record senza edizione 2027 (516 indirizzi; almeno 27 non leggibili, tra cui Codemotion, Italian Insurtech Summit, Forbes e Start Cup Emilia-Romagna; sugli altri ricerca automatica di date 2027) e ricerche per tema. Non è un censimento completo.
 
 Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, call volontari, punti da decidere) è consegnato a parte: gli Excel sono esclusi dalla repository.
+
+## Quarta ricerca (eventi in presenza, senza webinar)
+- **Siti prima non letti:** cercati per nome e presso altri enti. Nessuna data 2027 trovata per Codemotion Milano, Italian Insurtech Summit, Start Cup, PNI, Digital Design Days e AWS Summit Milano. Le date Forbes vengono solo dalla ricerca.
+- **Pagine controllate solo da uno script:** riletti i 153 eventi ad alta priorità; 145 confermati, 8 non leggibili o senza data visibile. Restano 146 record, quasi tutti a priorità media o bassa, con il solo controllo automatico.
+- **Organizzatori:** 283 siti di università, camere di commercio, parchi scientifici, incubatori, ordini e associazioni; 238 leggibili.
+- **Community tech:** 86 pagine Eventbrite (22 città e nazionali), Meetup in 10 città, Luma in 5, Google Developer Groups e Cloud Native.
+- **Convegni scientifici:** elenchi internazionali filtrati per l'Italia, date poi cercate sui siti ufficiali. Escluse le conferenze seriali presenti solo negli aggregatori.
+- Molti gruppi locali pubblicano gli incontri poche settimane prima: per il 2027 è visibile soprattutto il primo trimestre.
+- Nuova call volontari con modulo aperto: **Milano Blockchain Week**, 20–22/05. SFSCON (Bolzano, 12–13/11) raccoglie volontari da settembre.
 
 ## Volontariato
 Terza ricerca: aperti 316 siti di eventi 2027 (305 leggibili) e altri 341 di festival e TEDx (212 leggibili), seguendo i link per volontari. I moduli raggiungibili sono stati aperti, mai inviati.

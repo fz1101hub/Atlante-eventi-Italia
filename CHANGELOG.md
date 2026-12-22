@@ -3,6 +3,7 @@
 ## 2026-12-22
 - Riesame: aperte le fonti dei 410 record futuri o senza giorni, 9 correzioni di data e 147 nuovi eventi proposti in `data/2026-12-22/`.
 - Terza ricerca sul volontariato: call 2027 raccolte in `RIESAME.md`, 4 stati volontari da aggiornare.
+- Quarta ricerca (organizzatori, community, convegni, senza webinar): altri 93 eventi proposti, 240 in totale; riletti 153 eventi ad alta priorità.
 - File Excel per aggiornare il LIVE consegnato a parte, fuori dalla repository.
 - Proposte non applicate: nessuna modifica al LIVE, allo snapshot del 21/12 o al deployment.
 
