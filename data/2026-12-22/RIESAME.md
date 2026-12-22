@@ -12,14 +12,14 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 ## Esito dei 410 record
 | Esito | Record |
 |---|---|
-| Confermato, testo della pagina letto | 290 |
+| Confermato, testo della pagina letto | 314 |
 | Confermato sulla pagina ufficiale | 51 |
-| Data cambiata | 9 |
+| Data cambiata | 11 |
 | Non più in calendario | 4 |
-| Conflitto tra fonti | 3 |
-| Riscontrato solo tramite ricerca | 5 |
-| Data non trovata sulla pagina fonte | 9 |
-| Fonte non raggiungibile | 16 |
+| Conflitto tra fonti | 1 |
+| Riscontrato solo tramite ricerca | 4 |
+| Riscontrato su fonte secondaria | 1 |
+| Data non trovata sulla pagina fonte | 1 |
 | Senza giorni precisi | 23 |
 
 ## Correzioni proposte
@@ -34,11 +34,11 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 | AMP-B4-096 | VITE IV | 8–12/03 | **8–11/03** |
 | RIC-20261018-008 | ECSML | 8–10/02 | **7–10/02** |
 | AMP-B5-138 | FAST 2027 | 30/05–03/06 | **19–23/05** (contraddice la nota LIVE: chiedere conferma) |
+| 278 | NetZero Milan | 27–28/10 | **26–27/10** (fine da riconfermare) |
+| RIC-20261018-011 | EUCYS 2027, Genova | 21–25/09 | **21–26/09** |
 
 ## Da chiarire con gli organizzatori
 - Non più in calendario: FLL 3-8 Canazei 24/01, FLL 3-8 Mestre 07/02, FLL K-2 Verona 10/04, Q-Linkup Europe 26–28/01. Non risultano annullamenti dichiarati.
-- Conflitti: Italia Nomad Fest (fine 14 o 15/03), NetZero Milan (26–27 o 27–28/10).
-- Learning More Festival 26–28/02: il sito mostra solo il 2026 e nessuna fonte riporta il 2027.
 - Fibre Horizons 17–18/03: la homepage annuncia "new dates and location", una sottopagina conferma ancora le date.
 - Start Cup Lombardia, Piemonte Valle d'Aosta e Palermo 2026: periodo trascorso, finale da registrare.
 - AI Heroes 12/11 (RIC-ATL-20261031-003): data confermata, ma il sito indica città e sede da definire; il catalogo dice Bologna.
@@ -72,6 +72,17 @@ Letta la data nel testo della pagina e controllata la città; dove la fonte non 
 - **Procurement Forum (RIC-ATL-20261031B-007), 08/04:** il sito indica Magna Pars, il catalogo Hotel nhow.
 - **MLISE (AMP-B2-057), 9–12/06:** il sito indica Milano ovunque; il conflitto con Napoli non risulta più.
 - **SICUREZZA (101) e HostMilano:** siti non leggibili da qui, date lette nel calendario AEFI.
+
+## Verifica dei 33 eventi incerti
+Cercate altre pagine ufficiali quando quella indicata in catalogo non si apriva o non riportava la data. **24 confermati, 2 date da correggere, 5 con riscontro solo indiretto, 1 probabilmente ritirato, 1 ancora in conflitto.**
+- **NetZero Milan (278):** 26–27/10 invece di 27–28/10. Il sito ufficiale, visto solo tramite ricerca, indica 26–27 nella home e 26–28 in un'altra pagina.
+- **EUCYS (RIC-20261018-011):** 21–26/09 invece di 21–25/09, secondo la co-organizzatrice FAST.
+- **Macfrut N.E.X.T. (AMP-B1-018):** data confermata; la fiera è a Rimini, non a Cesena.
+- **Retail Insight (RIC-ATL-20261021C-007):** pagina rimossa e voce «Privato»; il 20/05 è ora occupato da un altro corso.
+- **Global Game Jam Napoli, Messina e Bari:** sedi nella mappa ufficiale, giorni locali non confermati.
+- **EAGE Digital, InterSystems Healthcare Conference:** date solo da ricerca o da un portale di eventi.
+- **AI 4 Future – Finale WMF (430):** conflitto invariato, vedi sopra.
+- Risolti: Italia Nomad Fest (6–14/03) e Learning More Festival (26–28/02).
 
 ## Volontariato
 Terza ricerca: aperti 316 siti di eventi 2027 (305 leggibili) e altri 341 di festival e TEDx (212 leggibili), seguendo i link per volontari. I moduli raggiungibili sono stati aperti, mai inviati.
