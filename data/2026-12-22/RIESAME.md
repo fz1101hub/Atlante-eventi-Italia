@@ -5,19 +5,18 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 ## Metodo e limiti
 - Controlli automatici su tutti i 1.105 record. Il sito pubblico coincide con lo snapshot (ID, nome, data, città).
 - Aperte le fonti indicate per tutti i 410 record futuri o senza giorni precisi. Esito riga per riga in `verifiche.csv`.
-- "DATA PRESENTE" significa che uno script ha trovato la data del catalogo sulla pagina fonte. **Non** è una rilettura umana di sede, programma o stato dell'evento.
+- Le 291 date trovate prima solo da uno script sono state poi rilette: nessun record resta con il solo controllo automatico.
 - "CONFERMATO" significa che la pagina è stata letta per quel record. "Testo della pagina letto" riguarda la data e il testo che la circonda, non il programma.
 - I 695 eventi conclusi non sono stati riverificati. L'assenza di una call volontari non prova che non esista.
 
 ## Esito dei 410 record
 | Esito | Record |
 |---|---|
-| Data presente sulla pagina fonte (automatico) | 146 |
-| Confermato, testo della pagina letto | 145 |
+| Confermato, testo della pagina letto | 290 |
 | Confermato sulla pagina ufficiale | 51 |
 | Data cambiata | 9 |
 | Non più in calendario | 4 |
-| Conflitto tra fonti | 2 |
+| Conflitto tra fonti | 3 |
 | Riscontrato solo tramite ricerca | 5 |
 | Data non trovata sulla pagina fonte | 9 |
 | Fonte non raggiungibile | 16 |
@@ -59,12 +58,20 @@ Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, 
 
 ## Quarta ricerca (eventi in presenza, senza webinar)
 - **Siti prima non letti:** cercati per nome e presso altri enti. Nessuna data 2027 trovata per Codemotion Milano, Italian Insurtech Summit, Start Cup, PNI, Digital Design Days e AWS Summit Milano. Le date Forbes vengono solo dalla ricerca.
-- **Pagine controllate solo da uno script:** riletti i 153 eventi ad alta priorità; 145 confermati, 8 non leggibili o senza data visibile. Restano 146 record, quasi tutti a priorità media o bassa, con il solo controllo automatico.
+- **Pagine controllate solo da uno script:** riletti i 153 eventi ad alta priorità; 145 confermati, 8 non leggibili o senza data visibile. I 146 record rimasti (gli 8 compresi) sono stati riletti dopo: vedi sotto.
 - **Organizzatori:** 283 siti di università, camere di commercio, parchi scientifici, incubatori, ordini e associazioni; 238 leggibili.
 - **Community tech:** 86 pagine Eventbrite (22 città e nazionali), Meetup in 10 città, Luma in 5, Google Developer Groups e Cloud Native.
 - **Convegni scientifici:** elenchi internazionali filtrati per l'Italia, date poi cercate sui siti ufficiali. Escluse le conferenze seriali presenti solo negli aggregatori.
 - Molti gruppi locali pubblicano gli incontri poche settimane prima: per il 2027 è visibile soprattutto il primo trimestre.
 - Nuova call volontari con modulo aperto: **Milano Blockchain Week**, 20–22/05. SFSCON (Bolzano, 12–13/11) raccoglie volontari da settembre.
+
+## Rilettura dei 146 record rimasti
+Letta la data nel testo della pagina e controllata la città; dove la fonte non si apriva, usata un'altra pagina ufficiale o il calendario AEFI. **145 date confermate, 1 non supportata dalla fonte.** Nessuna data cambiata. Da sistemare:
+- **AI 4 Future – Finale WMF (430), 12/06:** la pagina colloca la fase finale solo all'AI Festival di Milano; al WMF (10–12/06) le finaliste partecipano soltanto. Scheda da rivedere.
+- **AI 4 Future – Finale AI Festival (429), 12/02:** il festival è l'11–12/02, il giorno della finale non è indicato.
+- **Procurement Forum (RIC-ATL-20261031B-007), 08/04:** il sito indica Magna Pars, il catalogo Hotel nhow.
+- **MLISE (AMP-B2-057), 9–12/06:** il sito indica Milano ovunque; il conflitto con Napoli non risulta più.
+- **SICUREZZA (101) e HostMilano:** siti non leggibili da qui, date lette nel calendario AEFI.
 
 ## Volontariato
 Terza ricerca: aperti 316 siti di eventi 2027 (305 leggibili) e altri 341 di festival e TEDx (212 leggibili), seguendo i link per volontari. I moduli raggiungibili sono stati aperti, mai inviati.
