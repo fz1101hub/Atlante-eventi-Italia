@@ -1,5 +1,9 @@
 # Registro modifiche
 
+## 2026-12-22
+- Riesame parziale: 46 record verificati tramite ricerca web e 14 nuovi eventi proposti in `data/2026-12-22/`.
+- Proposte non applicate: nessuna modifica al LIVE, allo snapshot del 21/12 o al deployment.
+
 ## 2026-12-21
 - Checkpoint QA: 256 esiti individuali su 1.105 record.
 - Backup nativo ed Excel conservati in archivio Drive separato.
