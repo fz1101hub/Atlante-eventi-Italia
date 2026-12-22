@@ -13,11 +13,11 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 | Esito | Record |
 |---|---|
 | Data presente sulla pagina fonte (automatico) | 291 |
-| Confermato sulla pagina ufficiale | 50 |
+| Confermato sulla pagina ufficiale | 51 |
 | Data cambiata | 9 |
 | Non più in calendario | 4 |
 | Conflitto tra fonti | 2 |
-| Riscontrato solo tramite ricerca | 6 |
+| Riscontrato solo tramite ricerca | 5 |
 | Data non trovata sulla pagina fonte | 9 |
 | Fonte non raggiungibile | 16 |
 | Senza giorni precisi | 23 |
@@ -46,15 +46,24 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 La prima versione di questo riesame, basata sulla sola ricerca, segnalava ItaliaSec (381) a Roma. **Era sbagliato:** il sito indica Milano, 13–14/04, come il catalogo.
 
 ## Nuovi eventi proposti
-`nuovi-eventi-proposti.csv` contiene 43 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori. Cinque conferenze GrUSP hanno solo il mese.
+`nuovi-eventi-proposti.csv` contiene 134 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
+- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026.
+- 126 hanno la data su una fonte dell'organizzatore o una scheda TED; 8 su stampa, aggregatori o fonti miste, indicati nel file.
+- Sei hanno solo il mese: cinque conferenze GrUSP e Rome AI Festival.
+- La seconda ricerca ha coperto il calendario AEFI 2027, le pagine dei 636 record senza edizione 2027 (498 indirizzi su 516 hanno risposto) e ricerche per tema. Non è un censimento completo.
+
+Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, call volontari, punti da decidere) è consegnato a parte: gli Excel sono esclusi dalla repository.
 
 ## Volontariato, in ordine di urgenza
-1. **Festival Internazionale del Giornalismo**, Perugia 14–17/04: candidature entro il **31/12/2026**.
+1. **Festival Internazionale del Giornalismo**, Perugia 14–17/04: entro il **31/12/2026**.
 2. **Trieste Film Festival**, 15–23/01 (già in catalogo): call pubblicata, scadenza non indicata.
 3. **Bonanni a tutti**, Torino 8/01 (già in catalogo): volontari cercati.
-4. **Far East Film Festival**, Udine 23/04–01/05: candidature entro il **22/03/2027**.
-5. **Fa' la cosa giusta!**, Rho 5–7/03 (già in catalogo): call aperta, scadenza non indicata.
-6. **RE 2027**, Milano 23–27/08 (già in catalogo): Student Volunteers entro il **22/05/2027**.
-7. **TEDxGiarre**, 1–2/04: ricerca dichiarata, riscontrata solo tramite ricerca.
+4. **TEDxForlì**, 14/02: modulo aperto, scadenza non indicata.
+5. **Convegno Nazionale di Acustica**, Caserta 14–16/04: entro il **15/02/2027**, under 35 con esperienza in acustica.
+6. **Fa' la cosa giusta!**, Rho 5–7/03 (già in catalogo): call aperta, scadenza non indicata.
+7. **Far East Film Festival**, Udine 23/04–01/05: entro il **22/03/2027**.
+8. **La Guarimba**, Amantea 7–12/08: entro il **01/04/2027**.
+9. **RE 2027**, Milano 23–27/08 (già in catalogo): Student Volunteers entro il **22/05/2027**.
+10. **Maker Faire Trieste**, 22–23/05: domanda aperta, scadenza non indicata.
 
-Trento Film Festival e Biografilm: pagine volontari esistenti, call 2027 non accertata.
+Da confermare per il 2027: TEDxVenezia, TEDxGiarre, TEDxBenevento, TEDxBergamo, Trento Film Festival, Biografilm, Festival della Mente.
