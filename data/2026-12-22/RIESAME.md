@@ -50,7 +50,7 @@ La prima versione di questo riesame, basata sulla sola ricerca, segnalava Italia
 - Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026.
 - 126 hanno la data su una fonte dell'organizzatore o una scheda TED; 8 su stampa, aggregatori o fonti miste, indicati nel file.
 - Sei hanno solo il mese: cinque conferenze GrUSP e Rome AI Festival.
-- La seconda ricerca ha coperto il calendario AEFI 2027, le pagine dei 636 record senza edizione 2027 (498 indirizzi su 516 hanno risposto) e ricerche per tema. Non è un censimento completo.
+- La seconda ricerca ha coperto il calendario AEFI 2027, le pagine dei 636 record senza edizione 2027 (516 indirizzi; almeno 27 non leggibili, tra cui Codemotion, Italian Insurtech Summit, Forbes e Start Cup Emilia-Romagna; sugli altri ricerca automatica di date 2027) e ricerche per tema. Non è un censimento completo.
 
 Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, call volontari, punti da decidere) è consegnato a parte: gli Excel sono esclusi dalla repository.
 
