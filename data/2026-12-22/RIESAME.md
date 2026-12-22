@@ -46,24 +46,31 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 La prima versione di questo riesame, basata sulla sola ricerca, segnalava ItaliaSec (381) a Roma. **Era sbagliato:** il sito indica Milano, 13–14/04, come il catalogo.
 
 ## Nuovi eventi proposti
-`nuovi-eventi-proposti.csv` contiene 134 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
-- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026.
-- 126 hanno la data su una fonte dell'organizzatore o una scheda TED; 8 su stampa, aggregatori o fonti miste, indicati nel file.
+`nuovi-eventi-proposti.csv` contiene 147 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
+- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026. Terza ricerca, sul volontariato: 13.
+- 137 hanno la data su una fonte dell'organizzatore o una scheda TED; 10 su stampa, aggregatori o fonti miste, indicati nel file.
 - Sei hanno solo il mese: cinque conferenze GrUSP e Rome AI Festival.
 - La seconda ricerca ha coperto il calendario AEFI 2027, le pagine dei 636 record senza edizione 2027 (516 indirizzi; almeno 27 non leggibili, tra cui Codemotion, Italian Insurtech Summit, Forbes e Start Cup Emilia-Romagna; sugli altri ricerca automatica di date 2027) e ricerche per tema. Non è un censimento completo.
 
 Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, call volontari, punti da decidere) è consegnato a parte: gli Excel sono esclusi dalla repository.
 
-## Volontariato, in ordine di urgenza
-1. **Festival Internazionale del Giornalismo**, Perugia 14–17/04: entro il **31/12/2026**.
-2. **Trieste Film Festival**, 15–23/01 (già in catalogo): call pubblicata, scadenza non indicata.
-3. **Bonanni a tutti**, Torino 8/01 (già in catalogo): volontari cercati.
-4. **TEDxForlì**, 14/02: modulo aperto, scadenza non indicata.
-5. **Convegno Nazionale di Acustica**, Caserta 14–16/04: entro il **15/02/2027**, under 35 con esperienza in acustica.
-6. **Fa' la cosa giusta!**, Rho 5–7/03 (già in catalogo): call aperta, scadenza non indicata.
-7. **Far East Film Festival**, Udine 23/04–01/05: entro il **22/03/2027**.
-8. **La Guarimba**, Amantea 7–12/08: entro il **01/04/2027**.
-9. **RE 2027**, Milano 23–27/08 (già in catalogo): Student Volunteers entro il **22/05/2027**.
-10. **Maker Faire Trieste**, 22–23/05: domanda aperta, scadenza non indicata.
+## Volontariato
+Terza ricerca: aperti 316 siti di eventi 2027 (305 leggibili) e altri 341 di festival e TEDx (212 leggibili), seguendo i link per volontari. I moduli raggiungibili sono stati aperti, mai inviati.
 
-Da confermare per il 2027: TEDxVenezia, TEDxGiarre, TEDxBenevento, TEDxBergamo, Trento Film Festival, Biografilm, Festival della Mente.
+**Con scadenza**
+1. **Festival Internazionale del Giornalismo**, Perugia 14–17/04: **31/12/2026**.
+2. **Convegno Nazionale di Acustica**, Caserta 14–16/04: **15/02/2027**, under 35 con esperienza in acustica.
+3. **Far East Film Festival**, Udine 23/04–01/05: **22/03/2027**.
+4. **La Guarimba**, Amantea 7–12/08: **01/04/2027**.
+5. **Dialoghi di Pistoia**, 21–23/05: **10/04/2027**, studenti di 4ª–5ª superiore e universitari.
+6. **RE 2027**, Milano 23–27/08 (già in catalogo): **22/05/2027**.
+
+**Aperte o dichiarate, scadenza non indicata:** Bonanni a Tutti (8/01), Trieste Film Festival (15–23/01), TEDxForlì (14/02), Fa' la cosa giusta! (5–7/03), Sguardi Altrove (marzo, date in conflitto), TEDxGiarre (1–2/04), Maker Faire Trieste (22–23/05), PyCon Italia (2–5/06), WAVES '27 (2–9/06), Festival del Fundraising (14–16/06), Ferrara Buskers Festival (25–29/08), TEDxFrosinone (data da annunciare).
+
+**Non ancora aperte:** Checkout Summit (gennaio), INTER-NOISE, Wave by Vento, Rome Future Week, Bergamo Film Meeting (il modulo online è quello chiuso del 2026), Festivaletteratura.
+
+**Da confermare per il 2027:** TEDxVenezia, TEDxBenevento, TEDxBergamo, To The Peak, Asolo Art Film Festival, Buk Festival, Trento Film Festival, Biografilm, Festival della Mente.
+
+**Aggiornamenti proposti a schede esistenti:** Festival del Fundraising (69), Fa' la cosa giusta! (AMP-B2-053), Checkout Summit (RIC-ATL-20261021D-002), Wave by Vento (225). Dettagli nel file Excel.
+
+Limiti: 129 siti di festival e 11 di eventi in catalogo non hanno risposto; le call pubblicate solo sui social non sono state cercate.
