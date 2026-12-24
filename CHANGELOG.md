@@ -1,5 +1,11 @@
 # Registro modifiche
 
+## 2026-12-24
+- Quinta ricerca (festival culturali 2027): altri 313 eventi proposti, 553 in totale; nuove call volontari in `data/2026-12-22/RIESAME.md`.
+- Learning More Festival (74): data proposta 2–4/04 invece di 26–28/02, dal sito del festival.
+- File Excel unico per il LIVE consegnato a parte: sostituisce i due del 22/12.
+- Proposte non applicate: nessuna modifica al LIVE, allo snapshot del 21/12 o al deployment.
+
 ## 2026-12-22
 - Riesame: aperte le fonti dei 410 record futuri o senza giorni, 11 correzioni di data e 147 nuovi eventi proposti in `data/2026-12-22/`.
 - Terza ricerca sul volontariato: call 2027 raccolte in `RIESAME.md`, 4 stati volontari da aggiornare.

@@ -12,9 +12,9 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 ## Esito dei 410 record
 | Esito | Record |
 |---|---|
-| Confermato, testo della pagina letto | 314 |
+| Confermato, testo della pagina letto | 313 |
 | Confermato sulla pagina ufficiale | 51 |
-| Data cambiata | 11 |
+| Data cambiata | 12 |
 | Non più in calendario | 4 |
 | Conflitto tra fonti | 1 |
 | Riscontrato solo tramite ricerca | 4 |
@@ -28,6 +28,7 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 | 474 | Osservatorio Digital for Kids & Teens | 08/06 | **17/06** |
 | 477 | Osservatorio Food Sustainability | 17/06 | **08/06** |
 | NUOVO-003 | Richmond AI Business Forum | 25–27/05 | **16–18/05** |
+| 74 | Learning More Festival, Modena | 26–28/02 | **02–04/04** (sito del festival, 24/12) |
 | 115 | Future Week Torino | 24–30/05 | **7–12/06** |
 | RIC-ATL-20261021B-011 | Retail Institute, Phygital Customer Journey | 24/03 | **13/04** |
 | RIC-ATL-20261021C-006 | Retail Institute, Retail Media | 15/04 | **20/05** |
@@ -48,8 +49,8 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 La prima versione di questo riesame, basata sulla sola ricerca, segnalava ItaliaSec (381) a Roma. **Era sbagliato:** il sito indica Milano, 13–14/04, come il catalogo.
 
 ## Nuovi eventi proposti
-`nuovi-eventi-proposti.csv` contiene 240 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
-- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026. Terza ricerca, sul volontariato: 13. Quarta ricerca: 93 (ID 148–240).
+`nuovi-eventi-proposti.csv` contiene 553 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
+- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026. Terza ricerca, sul volontariato: 13. Quarta ricerca: 93 (ID 148–240). Quinta ricerca, sui festival culturali: 313 (ID 241–553).
 - Dei primi 147, 137 hanno la data su una fonte dell'organizzatore o una scheda TED; 10 su stampa, aggregatori o fonti miste. Dei 93 della quarta ricerca, 85 hanno una fonte dell'organizzatore e 8 una fonte secondaria. Il tipo è indicato nel file.
 - Sei hanno solo il mese: cinque conferenze GrUSP e Rome AI Festival.
 - La seconda ricerca ha coperto il calendario AEFI 2027, le pagine dei 636 record senza edizione 2027 (516 indirizzi; almeno 27 non leggibili, tra cui Codemotion, Italian Insurtech Summit, Forbes e Start Cup Emilia-Romagna; sugli altri ricerca automatica di date 2027) e ricerche per tema. Non è un censimento completo.
@@ -64,6 +65,15 @@ Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, 
 - **Convegni scientifici:** elenchi internazionali filtrati per l'Italia, date poi cercate sui siti ufficiali. Escluse le conferenze seriali presenti solo negli aggregatori.
 - Molti gruppi locali pubblicano gli incontri poche settimane prima: per il 2027 è visibile soprattutto il primo trimestre.
 - Nuova call volontari con modulo aperto: **Milano Blockchain Week**, 20–22/05. SFSCON (Bolzano, 12–13/11) raccoglie volontari da settembre.
+
+## Quinta ricerca (festival culturali 2027, 24/12/2026)
+- **Copertura:** tutte le 2.413 schede di TrovaFestival, con apertura dei siti ufficiali (circa 1.880 leggibili su 2.400), FestivalFinder, calendario AFIC, calendari comunali e ricerche per tema.
+- **Risultato:** 313 festival con periodo 2027 pubblicato: 241 con fonte dell'organizzatore, 72 con fonte secondaria (scheda FestivalFinder, TrovaFestival, stampa, calendari di settore). 19 hanno solo il mese.
+- **Esclusi:** rassegne di concerti singoli, stagioni teatrali, sagre, eventi all'estero.
+- **Senza date 2027 al 24/12:** tra gli altri Cortona On The Move, Torino Film Festival, Festa del Cinema di Roma, Spoleto, Ypsigrock, Internazionale a Ferrara. Molti annunciano le date in primavera: non è un censimento definitivo.
+- **Call volontari 2027 aperte:** Bolzano Film Festival (scadenza 15/02), Celebrazioni Voltiane a Como (31/01 per marzo, 30/04 per maggio–ottobre), EuroPride Torino (scadenza non indicata).
+- **Annunciate:** Torino Fringe (marzo), Kilowatt (marzo–aprile), pordenonelegge (maggio), Calabria Movie.
+- Per altri 16 festival la pagina volontari c'è, ma è ferma al 2026, chiusa o senza anno.
 
 ## Rilettura dei 146 record rimasti
 Letta la data nel testo della pagina e controllata la città; dove la fonte non si apriva, usata un'altra pagina ufficiale o il calendario AEFI. **145 date confermate, 1 non supportata dalla fonte.** Nessuna data cambiata. Da sistemare:
@@ -82,7 +92,7 @@ Cercate altre pagine ufficiali quando quella indicata in catalogo non si apriva 
 - **Global Game Jam Napoli, Messina e Bari:** sedi nella mappa ufficiale, giorni locali non confermati.
 - **EAGE Digital, InterSystems Healthcare Conference:** date solo da ricerca o da un portale di eventi.
 - **AI 4 Future – Finale WMF (430):** conflitto invariato, vedi sopra.
-- Risolti: Italia Nomad Fest (6–14/03) e Learning More Festival (26–28/02).
+- Risolti: Italia Nomad Fest (6–14/03). Learning More Festival risultava 26–28/02 sul portale turistico di Modena; il 24/12 il sito del festival indica 2–4/04: vedi correzioni.
 
 ## Volontariato
 Terza ricerca: aperti 316 siti di eventi 2027 (305 leggibili) e altri 341 di festival e TEDx (212 leggibili), seguendo i link per volontari. I moduli raggiungibili sono stati aperti, mai inviati.
