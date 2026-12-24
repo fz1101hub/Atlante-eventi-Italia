@@ -2,6 +2,7 @@
 
 ## 2026-12-24
 - Quinta ricerca (festival culturali 2027): altri 313 eventi proposti, 553 in totale; nuove call volontari in `data/2026-12-22/RIESAME.md`.
+- Verifica dei 72 festival con fonte secondaria: 20 confermati dall'organizzatore, una data corretta (UP TO YOU 16–23/05), 52 ancora da confermare; 6 festival aggiunti, 559 proposte in totale.
 - Learning More Festival (74): data proposta 2–4/04 invece di 26–28/02, dal sito del festival.
 - File Excel unico per il LIVE consegnato a parte: sostituisce i due del 22/12.
 - Proposte non applicate: nessuna modifica al LIVE, allo snapshot del 21/12 o al deployment.

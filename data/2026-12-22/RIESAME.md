@@ -49,8 +49,8 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 La prima versione di questo riesame, basata sulla sola ricerca, segnalava ItaliaSec (381) a Roma. **Era sbagliato:** il sito indica Milano, 13–14/04, come il catalogo.
 
 ## Nuovi eventi proposti
-`nuovi-eventi-proposti.csv` contiene 553 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
-- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026. Terza ricerca, sul volontariato: 13. Quarta ricerca: 93 (ID 148–240). Quinta ricerca, sui festival culturali: 313 (ID 241–553).
+`nuovi-eventi-proposti.csv` contiene 559 eventi 2027 assenti dal catalogo (18 colonne più `tipo_riscontro` e `note`). ID, ambito e priorità sono provvisori.
+- Prima ricerca: 43 eventi. Seconda ricerca: 91, di cui molti sono edizioni 2027 di serie già in catalogo solo per il 2026. Terza ricerca, sul volontariato: 13. Quarta ricerca: 93 (ID 148–240). Quinta ricerca, sui festival culturali: 319 (ID 241–559).
 - Dei primi 147, 137 hanno la data su una fonte dell'organizzatore o una scheda TED; 10 su stampa, aggregatori o fonti miste. Dei 93 della quarta ricerca, 85 hanno una fonte dell'organizzatore e 8 una fonte secondaria. Il tipo è indicato nel file.
 - Sei hanno solo il mese: cinque conferenze GrUSP e Rome AI Festival.
 - La seconda ricerca ha coperto il calendario AEFI 2027, le pagine dei 636 record senza edizione 2027 (516 indirizzi; almeno 27 non leggibili, tra cui Codemotion, Italian Insurtech Summit, Forbes e Start Cup Emilia-Romagna; sugli altri ricerca automatica di date 2027) e ricerche per tema. Non è un censimento completo.
@@ -68,7 +68,10 @@ Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, 
 
 ## Quinta ricerca (festival culturali 2027, 24/12/2026)
 - **Copertura:** tutte le 2.413 schede di TrovaFestival, con apertura dei siti ufficiali (circa 1.880 leggibili su 2.400), FestivalFinder, calendario AFIC, calendari comunali e ricerche per tema.
-- **Risultato:** 313 festival con periodo 2027 pubblicato: 241 con fonte dell'organizzatore, 72 con fonte secondaria (scheda FestivalFinder, TrovaFestival, stampa, calendari di settore). 19 hanno solo il mese.
+- **Risultato:** 319 festival con periodo 2027 pubblicato: 261 con fonte dell'organizzatore, 58 con fonte secondaria (schede FestivalFinder e Festhome, TrovaFestival, stampa, calendari di settore). 19 hanno solo il mese.
+- **Verifica delle 72 fonti secondarie:** cercati uno per uno il sito ufficiale, i bandi e la stampa. 20 date confermate dall'organizzatore, una corretta (UP TO YOU, Bergamo: 16–23/05 invece di 17–23/05). Le altre 52 restano secondarie: il sito non riporta ancora i giorni 2027 o non è leggibile.
+- **Da ricontrollare per primi:** Kilowatt (16 o 17/07), SEGNI Mantova, Dominio Pubblico e Italia Film Fedic (periodo 2027 diverso dalle ultime edizioni), SiciliAmbiente (sede in discussione). Le schede FestivalFinder possono essere superate: per Faito Doc il bando ufficiale indica altre date.
+- **Aggiunti durante la verifica:** Alkantara Fest, Noci Film Fest, Nextones, Catalysi, Stramurales, Quindici minuti di riflessione (ID 554–559), tutti da FestivalFinder.
 - **Esclusi:** rassegne di concerti singoli, stagioni teatrali, sagre, eventi all'estero.
 - **Senza date 2027 al 24/12:** tra gli altri Cortona On The Move, Torino Film Festival, Festa del Cinema di Roma, Spoleto, Ypsigrock, Internazionale a Ferrara. Molti annunciano le date in primavera: non è un censimento definitivo.
 - **Call volontari 2027 aperte:** Bolzano Film Festival (scadenza 15/02), Celebrazioni Voltiane a Como (31/01 per marzo, 30/04 per maggio–ottobre), EuroPride Torino (scadenza non indicata).
