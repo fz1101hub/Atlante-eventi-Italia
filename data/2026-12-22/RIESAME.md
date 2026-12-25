@@ -44,7 +44,7 @@ Proposte da valutare: né il Google Sheets LIVE né lo snapshot del 21/12 sono s
 - Start Cup Lombardia, Piemonte Valle d'Aosta e Palermo 2026: periodo trascorso, finale da registrare.
 - AI Heroes 12/11 (RIC-ATL-20261031-003): data confermata, ma il sito indica città e sede da definire; il catalogo dice Bologna.
 - Advanced Design Conference, Como 18–19/07: date confermate, ma nel programma i giorni della settimana non corrispondono al 2027.
-- EBAday compare due volte (77 e RIC-20261018-014), già annotato nel LIVE.
+- EBAday compare due volte (77 e RIC-20261018-014), già annotato nel LIVE: vedi l'audit del 25/12.
 
 La prima versione di questo riesame, basata sulla sola ricerca, segnalava ItaliaSec (381) a Roma. **Era sbagliato:** il sito indica Milano, 13–14/04, come il catalogo.
 
@@ -68,7 +68,7 @@ Il file Excel per aggiornare il LIVE (schede in formato 43 colonne, correzioni, 
 
 ## Quinta ricerca (festival culturali 2027, 24/12/2026)
 - **Copertura:** tutte le 2.413 schede di TrovaFestival, con apertura dei siti ufficiali (circa 1.880 leggibili su 2.400), FestivalFinder, calendario AFIC, calendari comunali e ricerche per tema.
-- **Risultato:** 319 festival con periodo 2027 pubblicato: 261 con fonte dell'organizzatore, 58 con fonte secondaria (schede FestivalFinder e Festhome, TrovaFestival, stampa, calendari di settore). 19 hanno solo il mese.
+- **Risultato:** 319 festival con periodo 2027 pubblicato: 261 con fonte dell'organizzatore, 58 con fonte secondaria (schede FestivalFinder e Festhome, TrovaFestival, stampa, calendari di settore). 17 hanno solo il mese (19 prima dell'audit).
 - **Verifica delle 72 fonti secondarie:** cercati uno per uno il sito ufficiale, i bandi e la stampa. 20 date confermate dall'organizzatore, una corretta (UP TO YOU, Bergamo: 16–23/05 invece di 17–23/05). Le altre 52 restano secondarie: il sito non riporta ancora i giorni 2027 o non è leggibile.
 - **Da ricontrollare per primi:** Kilowatt (16 o 17/07), SEGNI Mantova, Dominio Pubblico e Italia Film Fedic (periodo 2027 diverso dalle ultime edizioni), SiciliAmbiente (sede in discussione). Le schede FestivalFinder possono essere superate: per Faito Doc il bando ufficiale indica altre date.
 - **Aggiunti durante la verifica:** Alkantara Fest, Noci Film Fest, Nextones, Catalysi, Stramurales, Quindici minuti di riflessione (ID 554–559), tutti da FestivalFinder.
@@ -100,20 +100,42 @@ Cercate altre pagine ufficiali quando quella indicata in catalogo non si apriva 
 ## Volontariato
 Terza ricerca: aperti 316 siti di eventi 2027 (305 leggibili) e altri 341 di festival e TEDx (212 leggibili), seguendo i link per volontari. I moduli raggiungibili sono stati aperti, mai inviati.
 
-**Con scadenza**
-1. **Festival Internazionale del Giornalismo**, Perugia 14–17/04: **31/12/2026**.
-2. **Convegno Nazionale di Acustica**, Caserta 14–16/04: **15/02/2027**, under 35 con esperienza in acustica.
-3. **Far East Film Festival**, Udine 23/04–01/05: **22/03/2027**.
-4. **La Guarimba**, Amantea 7–12/08: **01/04/2027**.
-5. **Dialoghi di Pistoia**, 21–23/05: **10/04/2027**, studenti di 4ª–5ª superiore e universitari.
-6. **RE 2027**, Milano 23–27/08 (già in catalogo): **22/05/2027**.
+Stati aggiornati con l'audit del 25/12/2026. Nessuna candidatura inviata.
 
-**Aperte o dichiarate, scadenza non indicata:** Bonanni a Tutti (8/01), Trieste Film Festival (15–23/01), TEDxForlì (14/02), Fa' la cosa giusta! (5–7/03), Sguardi Altrove (marzo, date in conflitto), TEDxGiarre (1–2/04), Maker Faire Trieste (22–23/05), PyCon Italia (2–5/06), WAVES '27 (2–9/06), Festival del Fundraising (14–16/06), Ferrara Buskers Festival (25–29/08), TEDxFrosinone (data da annunciare).
+**Aperte con scadenza**
+1. **Festival Internazionale del Giornalismo**, Perugia 14–17/04: **31/12/2026**; cerca chi fa foto o video.
+2. **Celebrazioni Voltiane**, Como marzo–ottobre: **31/01/2027** per marzo, **30/04/2027** per maggio–ottobre.
+3. **Convegno Nazionale di Acustica**, Caserta 14–16/04: **15/02/2027**, under 35 con esperienza in acustica.
+4. **Bolzano Film Festival**, 9–17/04: **15/02/2027**; un'altra pagina dice 1/03, meglio la data più vicina.
+5. **Far East Film Festival**, Udine 23/04–01/05: **22/03/2027**.
+6. **La Guarimba**, Amantea 7–12/08: **01/04/2027**.
+7. **Dialoghi di Pistoia**, 21–23/05: **10/04/2027**, studenti di 4ª–5ª superiore e universitari.
+8. **INTER-NOISE**, Padova 22–25/08: **25/04/2027**, under 35 con esperienza in acustica.
+9. **RE 2027**, Milano 23–27/08 (già in catalogo): **22/05/2027**.
 
-**Non ancora aperte:** Checkout Summit (gennaio), INTER-NOISE, Wave by Vento, Rome Future Week, Bergamo Film Meeting (il modulo online è quello chiuso del 2026), Festivaletteratura.
+**Aperte, scadenza non indicata:** Bonanni a Tutti (8/01), Trieste Film Festival (15–23/01), Sguardi Altrove (marzo, date in conflitto), TEDxGiarre (1–2/04), Milano Blockchain Week (20–22/05), Maker Faire Trieste (22–23/05), PyCon Italia (2–5/06), WAVES '27 (2–9/06), WMF (10–12/06), Festival del Fundraising (14–16/06), EuroPride Torino, Color Fest (11–13/08), Ferrara Buskers Festival (25–29/08), Milano Off Fringe (30/09–10/10), Catania Off Fringe (21–31/10), TEDxFrosinone (data da annunciare).
 
-**Da confermare per il 2027:** TEDxVenezia, TEDxBenevento, TEDxBergamo, To The Peak, Asolo Art Film Festival, Buk Festival, Trento Film Festival, Biografilm, Festival della Mente.
+**In arrivo:** Checkout Summit (gennaio), Torino Fringe (marzo), Kilowatt (marzo–aprile), Festival della Mente (primavera), pordenonelegge (maggio), Calabria Movie e Bright Festival (annunciate).
 
-**Aggiornamenti proposti a schede esistenti:** Festival del Fundraising (69), Fa' la cosa giusta! (AMP-B2-053), Checkout Summit (RIC-ATL-20261021D-002), Wave by Vento (225). Dettagli nel file Excel.
+**Da confermare o non ancora aperte:** 40 call, tra cui Fa' la cosa giusta! e TEDxForlì, prima segnate come aperte. L'elenco completo è nel file Excel e nella dashboard.
+
+**Aggiornamenti proposti a schede esistenti:** Festival del Fundraising (69), WMF (65), Rome Future Week (119), Wave by Vento (225), Fa' la cosa giusta! (AMP-B2-053), Checkout Summit (RIC-ATL-20261021D-002), Private Equity Insights (RIC-ATL-20261220-006), EAGE Digitalization (RIC-ATL-20261220-044). Dettagli nel file Excel.
 
 Limiti: 129 siti di festival e 11 di eventi in catalogo non hanno risposto; le call pubblicate solo sui social non sono state cercate.
+
+## Audit del 25/12/2026
+Tre revisioni indipendenti (dati, dashboard, call volontari), senza partire dalle conclusioni precedenti. Ogni rilievo è stato ricontrollato prima della correzione; le pagine delle call sono state rilette dal vivo.
+
+**Dati**
+- **Doppioni o fuori perimetro nel LIVE:** 77 (EBAday), 13 (G-Factor), 316 (Art Code), 416 (DSC Next, trasferito ad Amsterdam); 146 e 353 sono parti di eventi già in elenco. Proposta: toglierli dal foglio.
+- **Titoli da correggere nel LIVE:** ItaliaSec (381) è a Milano; le tappe FIRST LEGO League di Cagliari e Fermo (419) hanno nel titolo una data diversa da quella della scheda.
+- **Milano Off Fringe** (450): è la 9ª edizione, 30/09–10/10. **Catania Off Fringe** (433): 21–31/10.
+- **Date ora segnate come discordanti:** Sguardi Altrove (136), WIAD (210), Cactus (373); già in catalogo Fibre Horizons (96), Advanced Design Conference e Private Equity Insights.
+- **SICUREZZA e HostMilano:** la data viene dal calendario AEFI, quindi la fonte è secondaria.
+- **Temi:** 9 forum Richmond erano classificati come cultura.
+
+**Call volontari:** 72 controllate, 25 aperte. Sono risultate aperte INTER-NOISE, Color Fest, WMF e i due festival Off; non più aperte TEDxForlì e Fa' la cosa giusta!. Tre pagine non erano leggibili il 25/12: Festivaletteratura, Worldpackers (Italia Nomad Fest) e Private Equity Insights.
+
+**Dashboard (privata):** corretti ricerca, conteggi e filtri; accessibilità portata oltre il livello AA delle WCAG, con contrasto del testo di almeno 7:1, uso completo da tastiera e tabelle alternative ai grafici. Non provata con lettori di schermo reali né con Safari.
+
+**Sito pubblico:** 26 elementi hanno un nome accessibile diverso dal testo visibile (WCAG 2.5.3). Il codice del sito non è in questa repository, quindi non è stato corretto.

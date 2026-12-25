@@ -1,5 +1,11 @@
 # Registro modifiche
 
+## 2026-12-25
+- Audit indipendente di dati, call volontari e dashboard: esito in `data/2026-12-22/RIESAME.md`.
+- 21 delle 559 proposte aggiornate (date, temi, stato e requisiti delle call); ID invariati, un solo titolo corretto (Milano Off Fringe, 9ª edizione).
+- Per il LIVE: 23 celle da correggere, 8 stati volontari e 6 righe da togliere, nel nuovo file Excel consegnato a parte, che sostituisce i precedenti.
+- Proposte non applicate: nessuna modifica al LIVE, allo snapshot del 21/12 o al deployment.
+
 ## 2026-12-24
 - Quinta ricerca (festival culturali 2027): altri 313 eventi proposti, 553 in totale; nuove call volontari in `data/2026-12-22/RIESAME.md`.
 - Verifica dei 72 festival con fonte secondaria: 20 confermati dall'organizzatore, una data corretta (UP TO YOU 16–23/05), 52 ancora da confermare; 6 festival aggiunti, 559 proposte in totale.
